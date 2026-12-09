@@ -4,6 +4,13 @@
 
 **关键词**：抖音直播 · 直播复盘 · 电商罗盘 · 直播大屏 · 讲解时间轴 · GPM · 憋单 · 全域投放 · 直播间数据分析 · 电商直播 · livestream analytics · douyin ecommerce · live commerce
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：报告以导出的整场原始数据为准。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
